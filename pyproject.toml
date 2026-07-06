@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mssql-mdf-parser"
+version = "1.0.0"
+description = "Parse SQL Server 2000/2005/2008 .mdf database files without a running SQL Server instance"
+readme = "README.md"
+requires-python = ">=3.6"
+license = { file = "LICENSE" }
+authors = [{ name = "Peter Kieser", email = "peter@kieser.ca" }]
+keywords = ["mssql", "sql-server", "mdf", "database", "parser", "sqlite", "forensics"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Database",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/pfak/mssql-mdf-parser"
+Repository = "https://github.com/pfak/mssql-mdf-parser"
+
+[project.scripts]
+mdf-parser = "mdf_parser:main"
+
+[tool.setuptools]
+py-modules = ["mdf_parser"]
